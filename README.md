@@ -1,9 +1,13 @@
 # Private Bernoulli Factories: Acting on a Probability without Learning It
 
-[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/private-bernoulli-factories-acting-on-a-probability-without-learning-it.html) | [DOI](https://doi.org/10.5281/zenodo.25673916)
+[Paper](main.pdf) | [Paper page](https://andotheror.github.io/p/private-bernoulli-factories-acting-on-a-probability-without-learning-it.html) | [DOI](https://doi.org/10.5281/zenodo.25691379)
 
-How many private coin flips are needed to act with probability f(p) when the bias p of the coin is unknown and f is a known decision rule?
+How many private observations of a biased coin are needed to act with probability f(p) when the bias p is unknown?
 
-Estimating f(p) up to error α takes of order 1/α² + 1/(αε) records under ε-differential privacy. We show that acting with the right probability is much cheaper than knowing it. If f has β > 1 derivatives and values bounded away from zero and one, then 1/ε + α^(-2/β)/log(1/α) records are necessary and sufficient up to constants. The error α does not appear in the cost of privacy at all.
+We study randomized decisions whose output law approximates a prescribed function of the input probability while protecting each observation under differential privacy. For Hölder continuous rules bounded away from zero and one, the sample complexity depends on both smoothness and the privacy budget. A transition for rough rules quantifies when privacy limits the improvement available from polynomial approximation. For nonconstant polynomial rules, we also determine the optimal cost of producing m actions whose joint law is close in total variation to m independent draws. The results extend to analytic rules with matching bounds for nonpolynomial rational functions. Exact joint simulation of polynomial rules costs order m/ε records at pure privacy level ε up to one.
 
-Keywords: differential privacy, Bernoulli factory, randomized decisions, polynomial approximation, Bernstein polynomials, private sampling
+Keywords: differential privacy, Bernoulli factory, private sampling, polynomial approximation, joint simulation
+
+[Supplementary material](supplement.zip)
+
+[First release](main_old.pdf)
